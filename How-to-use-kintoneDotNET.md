@@ -6,14 +6,14 @@ kintoneにアクセスするための設定を行っておきます。
 <?xml version="1.0"?>
 <configuration>
   <appSettings>
-    <add key="ktDomain" value="xxx" />  <!-- https://xxx.cybozu.com --->
-    <add key="ktAccessId" value="xxx" /> <!-- id for Basic Authentication (if you use) --->
-    <add key="ktAccessPassword" value="xxx" /> <!-- password for Basic Authentication (if you use) --->
-    <add key="ktLoginId" value="xxx" /> <!-- id for kintone Login (if you use) --->
-    <add key="ktLoginPassword" value="xxx" /> <!-- password for kintone Login (if you use) --->
-    <add key="proxy" value="http://xxx:8080" /> <!-- proxy address (if you use) --->
-    <add key="proxyUser" value="xxx" /> <!-- id for proxy authorization (if you use) --->
-    <add key="proxyPassword" value="xxx" /> <!-- password for proxy authorization (if you use) --->
+    <add key="ktDomain" value="xxx" />          <!-- https://xxx.cybozu.com -->
+    <add key="ktAccessId" value="xxx" />        <!-- Basic Authentication id (if you use) -->
+    <add key="ktAccessPassword" value="xxx" />  <!-- Basic Authentication password (if you use) -->
+    <add key="ktLoginId" value="xxx" />         <!-- kintone login  -->
+    <add key="ktLoginPassword" value="xxx" />   <!-- kintone password -->
+    <add key="proxy" value="http://xxx:8080" /> <!-- proxy address (if you use) -->
+    <add key="proxyUser" value="xxx" />         <!-- proxy authorization id (if you use) -->
+    <add key="proxyPassword" value="xxx" />     <!-- proxy authorization password (if you use) -->
 
     <add key="bookAppId" value="1" /> <!-- application id (as you like) -->
   </appSettings>
