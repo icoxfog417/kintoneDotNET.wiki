@@ -9,7 +9,7 @@ kintoneにアクセスするための設定を行っておきます。
     <add key="ktDomain" value="xxx" />          <!-- https://xxx.cybozu.com -->
     <add key="ktAccessId" value="xxx" />        <!-- Basic Authentication id (if you use) -->
     <add key="ktAccessPassword" value="xxx" />  <!-- Basic Authentication password (if you use) -->
-    <add key="ktLoginId" value="xxx" />         <!-- kintone login  -->
+    <add key="ktLoginId" value="xxx" />         <!-- kintone id  -->
     <add key="ktLoginPassword" value="xxx" />   <!-- kintone password -->
     <add key="proxy" value="http://xxx:8080" /> <!-- proxy address (if you use) -->
     <add key="proxyUser" value="xxx" />         <!-- proxy authorization id (if you use) -->
