@@ -24,7 +24,7 @@ kintoneにアクセスするための設定を行っておきます。
 ```
 ### 1.モデルを作成する
 kintone上のレコードを表現するモデルを作成します。  
-このモデルは、`AbskintoneModel`を継承して作成し、更新を行いたいプロパティには`UploadTarget`属性を付与してください。
+このモデルは、`AbskintoneModel`を継承して作成し、更新を行いたいプロパティには`kintoneItem`属性を付与してください。
 
 ```vb
 Imports kintoneDotNET.API
@@ -33,16 +33,16 @@ Imports kintoneDotNET.API.Types
 Public Class BookModel
     Inherits AbskintoneModel
 
-    <UploadTarget>
+    <kintoneItem>
     Public Property title As String = ""
 
-    <UploadTarget(InitialValue:="Comics")> 'ラジオボタンなどのリスト項目は、初期値の設定が可能
+    <kintoneItem(InitialValue:="Comics")> 'ラジオボタンなどのリスト項目は、初期値の設定が可能
     Public Property bookKind As String = ""
 
-    <UploadTarget> 'kintone上で日付/時刻/日付時刻何れでもDateTime。ただ、時刻の場合FieldTypeにTIME、日付時刻はDATETIMEを設定
+    <kintoneItem> 'kintone上で日付/時刻/日付時刻何れでもDateTime。ただ、時刻の場合FieldTypeにTIME、日付時刻はDATETIMEを設定
     Public Property dateField As DateTime = Nothing
 
-    <UploadTarget> '添付ファイルはkintoneFileのリストで宣言
+    <kintoneItem> '添付ファイルはkintoneFileのリストで宣言
     Public Property imageFile As New List(Of kintoneFile)
 
     Private _app As String = ""
