@@ -6,7 +6,7 @@ kintoneにアクセスするための設定を行っておきます。
 <?xml version="1.0"?>
 <configuration>
   <appSettings>
-    <add key="ktDomain" value="xxx" />          <!-- https://xxx.cybozu.com -->
+    <add key="ktDomain" value="xxx" />          <!-- xxx is domain that in https://xxx.cybozu.com -->
     <add key="ktAccessId" value="xxx" />        <!-- Basic Authentication id (if you use) -->
     <add key="ktAccessPassword" value="xxx" />  <!-- Basic Authentication password (if you use) -->
     <add key="ktLoginId" value="xxx" />         <!-- kintone id  -->
