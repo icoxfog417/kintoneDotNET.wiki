@@ -12,9 +12,6 @@ cloneした状態では当然kintoneへの接続情報が何もないため、�
 [こちら](https://gist.github.com/icoxfog417/10954505#file-app-debug-config)を元に`kintoneDotNET/kintoneDotNETTest`配下にapp.Debug.Configを作成してください(app.Configはそのままで、Debugの方に設定を記載)。
 
 4.テストの実行  
-ビルドをし、テストを実行します。
+ビルドをし、[テストを実行します](https://msdn.microsoft.com/ja-jp/library/ms182470.aspx)。
 `APITest.vb`の中にある`Read`が最も単純な読込のテストなので、まずはこちらを実行し稼働するかどうかテストしてみてください。
-
-
-
 
